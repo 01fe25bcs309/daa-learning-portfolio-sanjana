@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SANJANA ANGADI · DAA Learning Portfolio</title>
+    <meta
+      name="description"
+      content="Design and Analysis of Algorithms (26ECSC205 / 26ECAC204) Academic Learning Portfolio by SANJANA ANGADI (01FE25BCI051, Roll No: 132), KLE Technological University."
+    />
+    <meta property="og:title" content="SANJANA ANGADI · DAA Learning Portfolio" />
+    <meta
+      property="og:description"
+      content="Design and Analysis of Algorithms (26ECSC205 / 26ECAC204) Academic Learning Portfolio by SANJANA ANGADI (01FE25BCI051, Roll No: 132), KLE Technological University."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ======================== STICKY NAVIGATION ======================== -->
+    <header class="site-header" id="siteHeader">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a
+          href="#home"
+          class="logo"
+          id="brandLogo"
+          aria-label="Sanjana Angadi DAA Portfolio Home"
+        >
+          sanjana<span>.</span>daa
+        </a>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="nav-link" data-section="about">About Me</a>
+          </li>
+          <li class="nav-dropdown" id="selfLearningDropdown">
+            <button
+              type="button"
+              class="nav-link dropdown-toggle"
+              id="dropdownToggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+              data-group="self-learning"
+            >
+              Self Learning <span class="chevron" aria-hidden="true">▾</span>
+            </button>
+            <ul class="dropdown-menu" id="dropdownMenu" role="menu">
+              <li role="none">
+                <a
+                  href="#theory"
+                  role="menuitem"
+                  class="dropdown-item"
+                  data-section="theory"
+                >
+                  Theory
+                </a>
+              </li>
+              <li role="none">
+                <a
+                  href="#lab"
+                  role="menuitem"
+                  class="dropdown-item"
+                  data-section="lab"
+                >
+                  Laboratory
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <a href="#reflections" class="nav-link" data-section="reflections">
+              Reflections
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ======================== HOME / HERO ======================== -->
+      <section id="home" class="hero-wrapper">
+        <div class="hero">
+          <div class="hero-content reveal">
+            <p class="eyebrow">
+              DESIGN &amp; ANALYSIS OF ALGORITHMS · SEMESTER III · 2026–27
+            </p>
+            <h1>
+              Design.<br />
+              <span>Analyse.</span><br />
+              Innovate.
+            </h1>
+            <p class="hero-subtitle">
+              My journey through algorithmic thinking, problem-solving and
+              practical implementation.
+            </p>
+            <div class="hero-meta">
+              <span><strong>SANJANA ANGADI</strong></span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span>KLE Technological University</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span>Computer Science and Engineering (AI)</span>
+            </div>
+            <div class="hero-buttons">
+              <a href="#theory" class="primary-btn">Explore My Learning</a>
+              <a href="#lab" class="secondary-btn">View Lab Reports</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-hidden="true">
+            <div class="decorative-circle"></div>
+            <div class="decorative-ring"></div>
+            <svg
+              class="botanical-sprig"
+              viewBox="0 0 120 120"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M60 106C60 74 62 42 74 16"
+                stroke="#52634D"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+              <path
+                d="M61 86C44 82 32 70 28 56C43 56 56 64 61 86Z"
+                fill="#A9B49A"
+                fill-opacity="0.45"
+                stroke="#52634D"
+                stroke-width="1.3"
+              />
+              <path
+                d="M62 66C78 62 90 52 94 38C79 38 66 46 62 66Z"
+                fill="#A9B49A"
+                fill-opacity="0.45"
+                stroke="#52634D"
+                stroke-width="1.3"
+              />
+              <path
+                d="M65 46C50 42 40 32 38 20C51 20 62 28 65 46Z"
+                fill="#E5EBDD"
+                stroke="#52634D"
+                stroke-width="1.3"
+              />
+              <circle cx="74" cy="16" r="3" fill="#52634D" />
+            </svg>
+            <div class="portfolio-card">
+              <p class="card-kicker">ACADEMIC PORTFOLIO</p>
+              <h2>
+                Algorithmic<br />
+                Foundations
+              </h2>
+              <div class="card-line"></div>
+              <div class="card-stats">
+                <div>
+                  <strong id="theoryCount">07</strong>
+                  <small>Theory</small>
+                </div>
+                <div>
+                  <strong id="labCount">04</strong>
+                  <small>Lab Reports</small>
+                </div>
+              </div>
+              <div class="card-line"></div>
+              <small>26ECSC205 / 26ECAC204</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student Strip -->
+        <div class="student-strip" aria-label="Student identification summary">
+          <div class="student-strip-inner">
+            <div>
+              <small>STUDENT</small>
+              <h3>SANJANA ANGADI</h3>
+            </div>
+            <div>
+              <small>USN</small>
+              <h3>01FE25BCI051</h3>
+            </div>
+            <div>
+              <small>ROLL NUMBER</small>
+              <h3>132</h3>
+            </div>
+            <div>
+              <small>COURSE CODE</small>
+              <h3>26ECSC205 / 26ECAC204</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overview Cards -->
+        <div class="section overview-section">
+          <div class="overview-grid reveal">
+            <a href="#theory" class="overview-card">
+              <span class="overview-index">01</span>
+              <h3>Theory</h3>
+              <p>
+                Understanding algorithm design strategies, mathematical analysis
+                and problem-solving.
+              </p>
+              <span class="overview-link">Browse 7 Topics →</span>
+            </a>
+            <a href="#lab" class="overview-card">
+              <span class="overview-index">02</span>
+              <h3>Laboratory</h3>
+              <p>
+                Implementing algorithms and exploring their practical behaviour
+                through programming.
+              </p>
+              <span class="overview-link">View Lab Reports →</span>
+            </a>
+          </div>
+
+          <!-- Purpose of Portfolio -->
+          <div class="purpose-box reveal">
+            <p class="eyebrow">PURPOSE OF THIS PORTFOLIO</p>
+            <p class="purpose-text">
+              This portfolio documents my structured learning in
+              <strong>Design and Analysis of Algorithms</strong> during Semester
+              III at KLE Technological University. It brings together
+              theoretical study notes and laboratory implementations and
+              experiments—preserving original concepts, worked examples, and
+              complexity analyses in one cohesive academic archive.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== ABOUT ME ======================== -->
+      <section id="about" class="section-band">
+        <div class="section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">STUDENT PROFILE</p>
+            <h2>About Me</h2>
+            <p class="section-subtitle">
+              Academic background and motivation for studying algorithms.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-story reveal">
+              <p>
+                I am <strong>SANJANA ANGADI</strong>, a 2nd Year B.E. Computer
+                Science and Engineering student at
+                <strong>KLE Technological University</strong>, CSAI. My academic
+                interests center around programming, logical thinking, algorithm
+                design, and structured problem-solving.
+              </p>
+              <p>
+                Through the <em>Design and Analysis of Algorithms</em> course, I
+                am building a deeper appreciation for how mathematical reasoning
+                shapes efficient software—from analyzing recurrence relations
+                with the Master's Theorem to exploring how divide-and-conquer,
+                backtracking, probabilistic structures, string-matching
+                heuristics, and graph algorithms solve practical problems.
+              </p>
+              <p>
+                I enjoy connecting classroom concepts with real-world
+                applications through hands-on experimentation, careful dry runs,
+                and clean code organization.
+              </p>
+              <blockquote class="quote-card">
+                “An algorithm must be seen to be believed — elegance lies in
+                clarity, correctness, and thoughtful analysis of how work grows
+                with scale.”
+                <cite>— Algorithmic Thinking Reflection</cite>
+              </blockquote>
+            </div>
+
+            <aside class="profile-card reveal" aria-label="Student academic details">
+              <div class="profile-card-header">
+                <div class="profile-monogram" aria-hidden="true">SA</div>
+                <div>
+                  <h3>SANJANA ANGADI</h3>
+                  <p>2nd Year B.E. · Semester III</p>
+                </div>
+              </div>
+              <dl class="profile-list">
+                <div>
+                  <dt>Name</dt>
+                  <dd>SANJANA ANGADI</dd>
+                </div>
+                <div>
+                  <dt>USN</dt>
+                  <dd>01FE25BCI051</dd>
+                </div>
+                <div>
+                  <dt>Roll Number</dt>
+                  <dd>132</dd>
+                </div>
+                <div>
+                  <dt>Programme</dt>
+                  <dd>B.E. Computer Science and Engineering (AI)</dd>
+                </div>
+                <div>
+                  <dt>University</dt>
+                  <dd>KLE Technological University</dd>
+                </div>
+                <div>
+                  <dt>Department</dt>
+                  <dd>COMPUTER SCIENCE AND ENGINEERING (AI)</dd>
+                </div>
+                <div>
+                  <dt>Course</dt>
+                  <dd>Design and Analysis of Algorithms</dd>
+                </div>
+                <div>
+                  <dt>Course Code</dt>
+                  <dd>26ECSC205 / 26ECAC204</dd>
+                </div>
+                <div>
+                  <dt>Semester</dt>
+                  <dd>III</dd>
+                </div>
+                <div>
+                  <dt>Academic Year</dt>
+                  <dd>2026–27</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== SELF LEARNING – THEORY ======================== -->
+      <section id="theory" class="section-band section-tinted">
+        <div class="section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">PART A · SELF LEARNING</p>
+            <h2>Theory Topics</h2>
+            <p class="section-subtitle">
+              Seven core algorithmic topics curated from my course study
+              material. Select any card to read the complete structured learning
+              page with concepts, worked examples, complexity analysis, and
+              takeaways.
+            </p>
+          </div>
+          <div class="topic-grid" id="theoryGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ======================== SELF LEARNING – LABORATORY ======================== -->
+      <section id="lab" class="section-band">
+        <div class="section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">PART B · SELF LEARNING</p>
+            <h2>Laboratory Experiments</h2>
+            <p class="section-subtitle">
+              Practical laboratory studies from the source material, kept
+              distinct from the Theory section. Click any experiment card to
+              view its problem statement, algorithm, C++ program, sample
+              input/output, complexity analysis, and result.
+            </p>
+          </div>
+          <div class="source-note reveal">
+            <strong>Source Note:</strong> The original academic file
+            (<code>daa.sample.txt</code>) includes complete laboratory
+            write-ups for <strong>Lab 01</strong> (Strassen's Matrix
+            Multiplication), <strong>Lab 04</strong> (Skip Lists vs AVL Tree),
+            <strong>Lab 05</strong> (Boyer–Moore Pattern Matching), and
+            <strong>Lab 06</strong> (TSP using Branch and Bound). Inline C++
+            source code is present for Lab 05 and Lab 06; Lab 01 and Lab 04
+            reference external source files
+            (<code>Strassen_Matrix_Multiplication.cpp</code> and
+            <code>SkipList_vs_AVL.cpp</code>) which are not bundled in this
+            folder, so no unverified code has been fabricated.
+          </div>
+          <div class="topic-grid lab-grid" id="labGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ======================== REFLECTIONS ======================== -->
+      <section id="reflections" class="section-band section-tinted">
+        <div class="section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">COURSE REFLECTION</p>
+            <h2>Reflections</h2>
+            <p class="section-subtitle">
+              Personal insights from studying, implementing, and applying
+              algorithms during Semester III.
+            </p>
+          </div>
+
+          <div class="reflection-grid reveal">
+            <article class="reflection-card">
+              <h3>My Learning Experience</h3>
+              <p>
+                Studying Design and Analysis of Algorithms reshaped how I think
+                about solving problems. I learned to analyze time and space
+                complexity using recurrence relations and asymptotic notation,
+                compare different algorithm design paradigms, and evaluate how
+                searching, sorting, graph algorithms, and data structures behave
+                as inputs grow. Writing and tracing C++ implementations alongside
+                pseudocode helped make abstract ideas concrete.
+              </p>
+            </article>
+            <article class="reflection-card">
+              <h3>Laboratory Experience</h3>
+              <p>
+                The laboratory component bridged the gap between textbook
+                derivations and working programs. Testing boundary cases,
+                comparing Brute Force against Boyer–Moore or Branch and Bound,
+                and examining how Strassen's recursion overhead behaves on small
+                matrices showed me that theoretical efficiency and practical
+                runtime both matter when engineering software.
+              </p>
+            </article>
+          </div>
+
+          <div class="project-duo reveal mt-md">
+            <article class="content-panel">
+              <span class="panel-label">KEY TAKEAWAYS</span>
+              <h3>What I Will Carry Forward</h3>
+              <ul class="clean-list">
+                <li>
+                  Understanding algorithm efficiency and how growth rates impact
+                  scalability.
+                </li>
+                <li>
+                  Selecting suitable data structures based on the operations a
+                  problem demands.
+                </li>
+                <li>
+                  Analysing and comparing different algorithmic approaches before
+                  coding.
+                </li>
+                <li>
+                  Writing structured, readable, and well-tested C++ programs.
+                </li>
+                <li>
+                  Applying theoretical algorithms to practical, everyday
+                  problems.
+                </li>
+              </ul>
+            </article>
+            <article class="content-panel">
+              <span class="panel-label">FUTURE IMPROVEMENTS</span>
+              <h3>Realistic Next Steps</h3>
+              <ul class="clean-list">
+                <li>
+                  Adding recorded benchmark plots for Lab 01, Lab 04, Lab 05,
+                  and Lab 06 after running them on consistent hardware.
+                </li>
+                <li>
+                  Comparing empirical runtime growth against theoretical bounds
+                  across larger randomized test cases.
+                </li>
+                <li>
+                  Bundling verified C++ implementations for Lab 01 and Lab 04
+                  alongside detailed step-by-step dry runs.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================== TOPIC / LAB DETAIL MODAL ======================== -->
+    <div
+      class="modal-backdrop"
+      id="detailModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      hidden
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-header">
+          <div>
+            <span class="modal-kicker" id="modalKicker"></span>
+            <h2 id="modalTitle"></h2>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            id="modalClose"
+            aria-label="Close modal"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-body" id="modalBody"></div>
+        <div class="modal-footer">
+          <button type="button" class="secondary-btn" id="modalPrev">
+            ← Previous
+          </button>
+          <span class="badge" id="modalProgress"></span>
+          <button type="button" class="primary-btn" id="modalNext">
+            Next →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================== BACK TO TOP ======================== -->
+    <button
+      type="button"
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-title">Design. Analyse. Innovate.</p>
+        <p class="footer-sub">
+          SANJANA ANGADI · USN: 01FE25BCI051 · Roll No: 132<br />
+          Design and Analysis of Algorithms (26ECSC205 / 26ECAC204) · Semester
+          III · 2026–27<br />
+          KLE Technological University · Computer Science and Engineering (AI)
+        </p>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
